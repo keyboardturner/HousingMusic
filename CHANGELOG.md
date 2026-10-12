@@ -1,5 +1,9 @@
 [Full Changelog & Previous Releases](https://github.com/keyboardturner/HousingMusic/releases)
 
+# 0.1.7
+
+12.1.5 toc update
+
 # 0.1.6a
 
 Moved/updated some functions that will become deprecated
