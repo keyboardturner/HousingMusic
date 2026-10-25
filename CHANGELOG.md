@@ -1,5 +1,11 @@
 [Full Changelog & Previous Releases](https://github.com/keyboardturner/HousingMusic/releases)
 
+# 0.1.8
+
+Added additional "Manage Volume" checkbox, toggled off by default. This is to allow disabling the volume slider options.
+ - originally the volume sliders were supposed to copy the volume you had outdoor already, but some users still had a mismatch in volume levels
+ - an additional "outside volume" tooltip line is provided to show what volume level is restored when you exit the house
+
 # 0.1.7
 
 12.1.5 toc update
