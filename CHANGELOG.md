@@ -1,5 +1,11 @@
 [Full Changelog & Previous Releases](https://github.com/keyboardturner/HousingMusic/releases)
 
+# 0.1.9
+
+12.1.7 toc update
+
+rebuild music database
+
 # 0.1.8
 
 Added additional "Manage Volume" checkbox, toggled off by default. This is to allow disabling the volume slider options.
